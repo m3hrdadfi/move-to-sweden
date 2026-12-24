@@ -75,6 +75,12 @@
   - Agencies: Bjurfors, Fastighetsbyrån, Erik Olsson, etc.
 
 
+- **Internet on move-in day**
+  - Check whether your room has Wi-Fi or just a network socket. Ask what equipment is included before buying anything.
+  - In Gothenburg, [SGS](https://sgs.se/en/tenant-information/living-with-sgs/internet/) explains how to activate a connection with a computer and an Ethernet cable. For Wi-Fi on that network you need your own router with a WAN port.
+  - [Chalmers Studentbostäder](https://www.chalmersstudentbostader.se/en/bo-hos-oss/bredband-och-tv/) has separate instructions for Kapellgången 1 and 6.
+  - If you need to buy a router, compare Swedish offers on [Prisjakt](https://www.prisjakt.nu/) or look up the barcode (GTIN) on [PriceInfo](https://priceinfo.se/). Mesh kits can share a model name but contain different numbers of units. Check the pack size and current price including delivery with the shop.
+
 ### University & City-specific housing
 
 #### Gothenburg (Chalmers & GU)
